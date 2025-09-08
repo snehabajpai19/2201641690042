@@ -1,0 +1,14 @@
+{"time":"2025-09-08T09:41:09.728Z","type":"audit","message":"server.start","port":3000}
+{"time":"2025-09-08T09:42:38.818Z","type":"audit","message":"server.start","port":3000}
+{"time":"2025-09-08T09:45:45.743Z","type":"audit","message":"server.start","port":3000}
+{"time":"2025-09-08T09:45:48.886Z","method":"GET","path":"/healthz","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":304,"durationMs":7}
+{"time":"2025-09-08T09:45:48.913Z","method":"GET","path":"/favicon.ico","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":404,"durationMs":2}
+{"time":"2025-09-08T09:46:24.540Z","method":"OPTIONS","path":"/shorturls","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":204,"durationMs":2}
+{"time":"2025-09-08T09:46:24.553Z","type":"audit","message":"shorturl.created","code":"abcd1","url":"https://very-very-very-long-and-descriptive-subdomain-that-goes-on-and-on.somedomain.com/additional/directory/levels/for/more/length/really-log-sub-domain/a-really-log-page"}
+{"time":"2025-09-08T09:46:24.552Z","method":"POST","path":"/shorturls","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":201,"durationMs":2}
+{"time":"2025-09-08T09:46:26.785Z","type":"audit","message":"shorturl.clicked","code":"abcd1","ip":"::1"}
+{"time":"2025-09-08T09:46:26.784Z","method":"GET","path":"/abcd1","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":302,"durationMs":3}
+{"time":"2025-09-08T09:47:18.085Z","method":"OPTIONS","path":"/shorturls","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":204,"durationMs":1}
+{"time":"2025-09-08T09:47:18.088Z","method":"POST","path":"/shorturls","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":400,"durationMs":1}
+{"time":"2025-09-08T09:47:21.383Z","type":"audit","message":"shorturl.created","code":"abcd12","url":"https://very-very-very-long-and-descriptive-subdomain-that-goes-on-and-on.somedomain.com/additional/directory/levels/for/more/length/really-log-sub-domain/a-really-log-page"}
+{"time":"2025-09-08T09:47:21.382Z","method":"POST","path":"/shorturls","ip":"::1","ua":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","status":201,"durationMs":2}
